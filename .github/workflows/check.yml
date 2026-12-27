@@ -14,4 +14,5 @@ jobs:
         with:
           repository: omacom/omarchy-themes-backgrounds
           path: backgrounds
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: bin/check backgrounds
